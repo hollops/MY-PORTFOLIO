@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concept Demos by Paul Oladipo</title>
+<meta name="description" content="Premium concept website demos by Paul Oladipo. Concept demos only, not official business websites.">
+<style>
+:root{--ink:#10131a;--paper:#f7f3ec;--mut:#5c6470;--line:rgba(16,19,26,.12);--radius:26px;--shadow:0 24px 60px rgba(16,19,26,.16)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;overflow-x:hidden}
+a{color:inherit}img,svg{max-width:100%}.wrap{width:min(1120px,calc(100% - 36px));margin-inline:auto}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(247,243,236,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+.brand{font-weight:900;letter-spacing:-.03em}.brand span{color:#b3541e}
+.picker{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.picker a{text-decoration:none;font-size:.86rem;font-weight:750;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:#fff8}
+.hero-hub{padding:64px 0 34px;position:relative}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.74rem;font-weight:900;color:#b3541e}
+h1{font-size:clamp(2.4rem,7vw,5.2rem);line-height:.95;letter-spacing:-.055em;margin:.18em 0}
+h2{font-size:clamp(2rem,5vw,3.6rem);line-height:1;letter-spacing:-.045em;margin:.15em 0 .35em}
+h3{font-size:1.25rem;letter-spacing:-.02em;margin:.2em 0 .35em}
+.lead{font-size:clamp(1.02rem,2vw,1.25rem);color:var(--mut);max-width:720px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0 10px}
+.pick{display:block;text-decoration:none;border-radius:var(--radius);padding:24px;color:white;min-height:210px;position:relative;overflow:hidden;box-shadow:var(--shadow);transform-style:preserve-3d;transition:transform .35s ease}
+.pick:after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;right:-70px;top:-90px;background:rgba(255,255,255,.22);filter:blur(2px)}
+.pick b{font-size:1.55rem;letter-spacing:-.03em;display:block}.pick p{opacity:.88;max-width:90%}.pick small{font-weight:900;text-transform:uppercase;letter-spacing:.12em}
+.pick.el{background:linear-gradient(140deg,#7c1d12,#c2410c 55%,#f59e0b)}.pick.derek{background:linear-gradient(140deg,#020617,#0f3b57 55%,#06b6d4)}.pick.laia{background:linear-gradient(140deg,#581c3a,#be185d 55%,#f59e0b)}
+.demo{margin:54px auto;border-radius:38px;overflow:hidden;box-shadow:var(--shadow);background:white;border:1px solid var(--line)}
+.concept{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:12px 20px;background:#10131a;color:#fff;font-size:.9rem}
+.concept b{color:#fbbf24}.concept a{font-weight:800}
+.stage{padding:clamp(28px,6vw,68px);position:relative;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(1px);opacity:.5;pointer-events:none;will-change:transform}
+.grid{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center;position:relative;z-index:2}
+.pill{display:inline-flex;gap:8px;align-items:center;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.72);border:1px solid var(--line);font-weight:800;font-size:.85rem}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:900;padding:14px 20px;border-radius:999px;border:1px solid transparent;transition:transform .25s ease,box-shadow .25s ease}
+.btn:hover{transform:translateY(-2px)}.btn.dark{background:#10131a;color:white}.btn.light{background:white;color:#10131a;border-color:var(--line)}.btn.accent{color:white}
+.visual{min-height:380px;border-radius:32px;position:relative;overflow:hidden;transform-style:preserve-3d;box-shadow:var(--shadow)}
+.visual .plate,.visual .car,.visual .cake{position:absolute;inset:0;display:grid;place-items:center}
+.float{position:absolute;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-radius:18px;padding:13px 16px;box-shadow:0 16px 38px rgba(0,0,0,.18);font-weight:850;z-index:3}
+.float small{display:block;color:var(--mut);font-weight:700}
+.section{padding:clamp(28px,5vw,54px)}
+.section.alt{background:#faf8f3}.section-head{max-width:760px;margin-bottom:24px}
+.menu-grid,.pack-grid,.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:white;border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 12px 32px rgba(16,19,26,.07)}
+.card .price{font-size:1.45rem;font-weight:950;letter-spacing:-.03em}.muted{color:var(--mut)}.tag{font-size:.75rem;font-weight:900;text-transform:uppercase;letter-spacing:.12em}
+.list{list-style:none;padding:0;margin:14px 0}.list li{padding:9px 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;gap:14px}
+.gal div{min-height:190px;border-radius:24px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:18px;color:white;font-weight:900;box-shadow:0 16px 36px rgba(16,19,26,.14)}
+.gal div:before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,.24);right:-55px;top:-70px}
+.gal span{position:relative;z-index:2;text-shadow:0 2px 14px rgba(0,0,0,.35)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+form{display:grid;gap:12px}label{font-weight:800;font-size:.92rem}input,select,textarea{width:100%;margin-top:5px;padding:13px 14px;border:1px solid var(--line);border-radius:14px;font:inherit;background:white}
+textarea{min-height:92px;resize:vertical}.note{font-size:.9rem;color:var(--mut)}
+.loc{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cta{padding:30px clamp(24px,5vw,54px);background:#10131a;color:white;display:flex;justify-content:space-between;gap:22px;align-items:center;flex-wrap:wrap}
+.cta p{color:#cbd5e1;margin:.25em 0}.cta .btn{background:#f59e0b;color:#10131a}
+footer{padding:34px 0 54px;color:var(--mut);font-size:.94rem}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.in{opacity:1;transform:none}
+/* El Diner */
+.el-stage{background:radial-gradient(circle at 85% 10%,#fed7aa,transparent 34%),linear-gradient(145deg,#fff7ed,#ffedd5 55%,#fef3c7)}
+.el .tag,.el .eyebrow{color:#c2410c}.el .btn.accent{background:#c2410c}.el-visual{background:linear-gradient(150deg,#431407,#9a3412 52%,#f59e0b)}
+.el-visual .ring{width:min(320px,72vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff7ed 0 34%,#fdba74 35% 48%,#fff 49% 62%,#7c2d12 63% 68%,transparent 69%);box-shadow:0 34px 70px rgba(0,0,0,.35);transform:rotateX(58deg) rotateZ(-18deg)}
+.g1{background:linear-gradient(145deg,#7c2d12,#ea580c)}.g2{background:linear-gradient(145deg,#365314,#65a30d)}.g3{background:linear-gradient(145deg,#991b1b,#f59e0b)}
+/* Derek */
+.derek-stage{background:radial-gradient(circle at 85% 8%,#a5f3fc,transparent 32%),linear-gradient(145deg,#f0f9ff,#e0f2fe 55%,#f8fafc)}
+.derek .tag,.derek .eyebrow{color:#0369a1}.derek .btn.accent{background:#0284c7}.derek-visual{background:linear-gradient(150deg,#020617,#0c4a6e 55%,#0891b2)}
+.car-shape{width:min(430px,86%);height:150px;position:relative;filter:drop-shadow(0 30px 34px rgba(0,0,0,.45))}
+.car-shape:before{content:"";position:absolute;left:4%;right:4%;bottom:34px;height:66px;border-radius:70px 90px 24px 24px;background:linear-gradient(180deg,#e2e8f0,#64748b 58%,#1e293b)}
+.car-shape:after{content:"";position:absolute;left:24%;right:22%;bottom:88px;height:62px;border-radius:70px 80px 12px 12px;background:linear-gradient(180deg,#bae6fd,#0369a1)}
+.wheel{position:absolute;bottom:8px;width:58px;height:58px;border-radius:50%;background:radial-gradient(circle,#e2e8f0 0 24%,#0f172a 25% 62%,#334155 63%);z-index:2}.wheel.a{left:15%}.wheel.b{right:15%}
+.shine{position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.35) 48%,transparent 60%);transform:translateX(-60%);animation:shine 5s ease-in-out infinite}
+@keyframes shine{0%,55%{transform:translateX(-65%)}85%,100%{transform:translateX(65%)}}
+.d1{background:linear-gradient(145deg,#082f49,#0284c7)}.d2{background:linear-gradient(145deg,#111827,#475569)}.d3{background:linear-gradient(145deg,#164e63,#06b6d4)}
+/* Laia */
+.laia-stage{background:radial-gradient(circle at 85% 10%,#fbcfe8,transparent 34%),linear-gradient(145deg,#fff1f2,#fce7f3 55%,#fef3c7)}
+.laia .tag,.laia .eyebrow{color:#be185d}.laia .btn.accent{background:#be185d}.laia-visual{background:linear-gradient(150deg,#500724,#9d174d 55%,#f59e0b)}
+.cake-shape{width:min(300px,74vw);display:grid;justify-items:center;filter:drop-shadow(0 32px 38px rgba(0,0,0,.32))}
+.tier{border-radius:22px 22px 12px 12px;background:linear-gradient(180deg,#fff,#fbcfe8);position:relative}
+.tier:before{content:"";position:absolute;left:0;right:0;top:0;height:22px;border-radius:22px;background:#be185d}
+.t1{width:52%;height:82px}.t2{width:74%;height:96px;margin-top:-8px}.t3{width:100%;height:112px;margin-top:-8px}
+.l1{background:linear-gradient(145deg,#831843,#db2777)}.l2{background:linear-gradient(145deg,#92400e,#f59e0b)}.l3{background:linear-gradient(145deg,#701a3d,#fb7185)}
+@media(max-width:860px){.cards,.menu-grid,.pack-grid,.gal{grid-template-columns:1fr}.grid,.split,.loc{grid-template-columns:1fr}.visual{min-height:320px}.topbar .wrap{align-items:flex-start;flex-direction:column}.picker{justify-content:flex-start}.demo{border-radius:28px}.concept{font-size:.84rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+<div class="brand">Paul Oladipo <span>Concept Demos</span></div>
+<nav class="picker" aria-label="Choose a concept demo">
+<a href="#el-diner">El Diner</a><a href="#detailing-with-derek">Detailing With Derek</a><a href="#laias-dominican-bakery">Laia's Bakery</a>
+</nav></div></header>
+
+<main class="wrap">
+<section class="hero-hub reveal">
+<p class="eyebrow">Premium concept demos</p>
+<h1>Three businesses.<br>Three new front doors.</h1>
+<p class="lead">Fast, sleek concept websites built to show what a proper online home could look like: clear menu or packages, easy booking or ordering, and tap-to-call or text. Each demo is a concept by Paul Oladipo, not the business's official website.</p>
+<div class="cards">
+<a class="pick el tilt" href="#el-diner"><small>Tex-Mex · Texas</small><b>El Diner</b><p>Two locations, one clear menu, daily specials and call-to-order.</p></a>
+<a class="pick derek tilt" href="#detailing-with-derek"><small>Mobile detailing · Florida</small><b>Detailing With Derek</b><p>Packages, ceramic shine and a simple booking request.</p></a>
+<a class="pick laia tilt" href="#laias-dominican-bakery"><small>Dominican bakery · Georgia</small><b>Laia's Dominican Bakery</b><p>Cakes, picaderas and made-to-order pre-orders.</p></a>
+</div>
+</section>
+
+<!-- EL DINER -->
+<article class="demo el reveal" id="el-diner">
+<div class="concept"><span><b>Concept demo by Paul Oladipo</b> — not the official website</span><a href="https://wa.link/3owav0">Want one like this? WhatsApp Paul</a></div>
+<section class="stage el-stage">
+<div class="orb" data-parallax="18" style="width:220px;height:220px;background:#fdba74;right:6%;top:8%"></div>
+<div class="grid">
+<div>
+<span class="pill">Clute + Angleton, Texas</span>
+<h2>El Diner, easy to find. Easy to order.</h2>
+<p class="lead">Tex-Mex flavour with both locations in one place. See the menu structure, check today's special, then call your nearest spot.</p>
+<div class="btns">
+<a class="btn accent" href="tel:+19793654289">Call Clute · 979-365-4289</a>
+<a class="btn dark" href="tel:+19793084117">Call Angleton · 979-308-4117</a>
+<a class="btn light" href="#el-menu">View menu layout</a>
+</div>
+<p class="note">Instagram/Facebook: @el.diner25 · Hours and exact menu/prices to confirm with owner.</p>
+</div>
+<div class="visual el-visual tilt" aria-label="Stylised Tex-Mex plate illustration">
+<div class="plate"><div class="ring"></div></div>
+<div class="float" style="left:18px;top:18px">Daily specials<small>Updated by the owner</small></div>
+<div class="float" style="right:18px;bottom:18px">2 locations<small>Clute · Angleton</small></div>
+</div>
+</div>
+</section>
+<section class="section" id="el-menu">
+<div class="section-head"><p class="tag">Menu layout</p><h3>One menu customers can actually read</h3><p class="muted">No more hunting through social images. Final dishes and prices would come from the owner before launch.</p></div>
+<div class="menu-grid">
+<div class="card"><p class="tag">Start here</p><h3>Daily Specials</h3><ul class="list"><li><span>Today's special</span><b>Owner to confirm</b></li><li><span>Weekend special</span><b>Owner to confirm</b></li><li><span>Family deal</span><b>Owner to confirm</b></li></ul></div>
+<div class="card"><p class="tag">Tex-Mex favourites</p><h3>Plates &amp; Classics</h3><ul class="list"><li><span>Signature plates</span><b>Menu to confirm</b></li><li><span>Tacos &amp; wraps</span><b>Menu to confirm</b></li><li><span>Sides &amp; extras</span><b>Menu to confirm</b></li></ul></div>
+<div class="card"><p class="tag">Order direct</p><h3>Call Ahead</h3><p class="muted">A direct call button for each location, with delivery-app links added only if the owner wants them.</p><div class="btns"><a class="btn accent" href="tel:+19793654289">Clute</a><a class="btn dark" href="tel:+19793084117">Angleton</a></div></div>
+</div>
+</section>
+<section class="section alt">
+<div class="section-head"><p class="tag">Gallery style</p><h3>Food first, fast on mobile</h3><p class="muted">Real food photos would replace these colour panels. Lightweight layout, no heavy gallery slowing the page.</p></div>
+<div class="gal"><div class="g1"><span>Fresh off the grill</span></div><div class="g2"><span>Daily specials</span></div><div class="g3"><span>Family favourites</span></div></div>
+</section>
+<section class="section">
+<div class="section-head"><p class="tag">Locations</p><h3>Pick your spot</h3></div>
+<div class="loc">
+<div class="card"><h3>Clute, TX</h3><p class="muted">Address and hours to confirm with owner.</p><a class="btn accent" href="tel:+19793654289">Call 979-365-4289</a></div>
+<div class="card"><h3>Angleton, TX</h3><p class="muted">Address and hours to confirm with owner.</p><a class="btn dark" href="tel:+19793084117">Call 979-308-4117</a></div>
+</div>
+</section>
+<div class="cta"><div><b>Like this direction for El Diner?</b><p>Paul can build the real version with the owner's menu, photos, hours and ordering links.</p></div><a class="btn" href="https://wa.link/3owav0">WhatsApp Paul</a></div>
+</article>
+
+<!-- DEREK -->
+<article class="demo derek reveal" id="detailing-with-derek">
+<div class="concept"><span><b>Concept demo by Paul Oladipo</b> — not the official website</span><a href="https://wa.link/3owav0">Want one like this? WhatsApp Paul</a></div>
+<section class="stage derek-stage">
+<div class="orb" data-parallax="18" style="width:220px;height:220px;background:#7dd3fc;right:6%;top:8%"></div>
+<div class="grid">
+<div>
+<span class="pill">Mobile detailing · Fort Myers, FL</span>
+<h2>Detailing With Derek. Book the shine.</h2>
+<p class="lead">Mobile auto detailing with ceramic and paint-correction options. Pick a package, send your vehicle details, and Derek confirms availability.</p>
+<div class="btns">
+<a class="btn accent" href="tel:+17868700123">Call 786-870-0123</a>
+<a class="btn dark" href="sms:+17868700123?&amp;body=Hi%20Derek%2C%20I%27d%20like%20to%20book%20a%20detail.%20Vehicle%3A%20%20Location%3A%20%20Preferred%20day%3A">Text to book</a>
+<a class="btn light" href="#derek-packages">See packages</a>
+</div>
+<p class="note">Instagram/Facebook: @detailingwithderek · Service area details and current availability to confirm with owner.</p>
+</div>
+<div class="visual derek-visual tilt" aria-label="Stylised detailed car illustration">
+<div class="shine"></div><div class="car"><div class="car-shape"><span class="wheel a"></span><span class="wheel b"></span></div></div>
+<div class="float" style="left:18px;top:18px">Ceramic + correction<small>Premium finish options</small></div>
+<div class="float" style="right:18px;bottom:18px">We come to you<small>Mobile service</small></div>
+</div>
+</div>
+</section>
+<section class="section" id="derek-packages">
+<div class="section-head"><p class="tag">Packages</p><h3>Clear choices, no DM guessing</h3><p class="muted">Specials seen in recent posts were around $170-$180. Current package prices by vehicle size to confirm with owner before launch.</p></div>
+<div class="pack-grid">
+<div class="card"><p class="tag">Refresh</p><h3>Essential Detail</h3><p class="price">Price to confirm</p><ul class="list"><li><span>Exterior wash</span><b>Included</b></li><li><span>Interior tidy</span><b>Included</b></li><li><span>Windows &amp; tyres</span><b>Included</b></li></ul></div>
+<div class="card"><p class="tag">Most complete</p><h3>Full Detail</h3><p class="price">Price to confirm</p><ul class="list"><li><span>Inside + outside</span><b>Included</b></li><li><span>Deep clean areas</span><b>Owner to confirm</b></li><li><span>Finish protection</span><b>Owner to confirm</b></li></ul></div>
+<div class="card"><p class="tag">Premium</p><h3>Ceramic / Correction</h3><p class="price">Quote first</p><ul class="list"><li><span>Paint correction</span><b>By vehicle</b></li><li><span>Ceramic option</span><b>By vehicle</b></li><li><span>Consultation</span><b>Call/text</b></li></ul></div>
+</div>
+</section>
+<section class="section alt">
+<div class="section-head"><p class="tag">Results style</p><h3>Before, after, booked</h3><p class="muted">Owner photos and short videos would sit here, compressed for fast loading.</p></div>
+<div class="gal"><div class="d1"><span>Gloss finish</span></div><div class="d2"><span>Interior reset</span></div><div class="d3"><span>Ceramic shine</span></div></div>
+</section>
+<section class="section">
+<div class="split">
+<div><p class="tag">Booking request</p><h3>Tell Derek what you drive</h3><p class="muted">This concept form opens a pre-filled text. No account, no waiting for a DM reply just to start.</p><p><b>Fort Myers, FL</b> mobile service. Exact service area to confirm with owner.</p></div>
+<form id="derek-form">
+<label>Your name<input name="name" autocomplete="name" placeholder="Name"></label>
+<label>Vehicle<input name="vehicle" placeholder="Year, make, model"></label>
+<label>Package<select name="package"><option>Essential Detail</option><option>Full Detail</option><option>Ceramic / Paint Correction</option><option>Not sure yet</option></select></label>
+<label>Preferred day<input name="day" placeholder="e.g. Saturday morning"></label>
+<button class="btn accent" type="submit">Text this booking request</button>
+<p class="note">Concept demo only. The text goes to 786-870-0123 if you tap send in your messaging app.</p>
+</form>
+</div>
+</section>
+<div class="cta"><div><b>Like this direction for Detailing With Derek?</b><p>Paul can build the real version with confirmed packages, service area, photos and availability.</p></div><a class="btn" href="https://wa.link/3owav0">WhatsApp Paul</a></div>
+</article>
+
+<!-- LAIA -->
+<article class="demo laia reveal" id="laias-dominican-bakery">
+<div class="concept"><span><b>Concept demo by Paul Oladipo</b> — not the official website</span><a href="https://wa.link/3owav0">Want one like this? WhatsApp Paul</a></div>
+<section class="stage laia-stage">
+<div class="orb" data-parallax="18" style="width:220px;height:220px;background:#f9a8d4;right:6%;top:8%"></div>
+<div class="grid">
+<div>
+<span class="pill">Acworth, GA · Made to order</span>
+<h2>Laia's Dominican Bakery, made for your celebration.</h2>
+<p class="lead"><b>Hecho a pedido.</b> Cakes and picaderas prepared to order, with clear starting prices and a simple pre-order path.</p>
+<div class="btns">
+<a class="btn accent" href="tel:+14047234964">Call 404-723-4964</a>
+<a class="btn dark" href="sms:+14047234964?&amp;body=Hi%20Laia%27s%20Dominican%20Bakery%2C%20I%27d%20like%20to%20place%20an%20order.%20Date%3A%20%20Item%3A%20%20Servings%3A">Text to order</a>
+<a class="btn light" href="#laia-menu">See menu</a>
+</div>
+<p class="note">Instagram: @laiasdominicanbakery1 · Please order 5 days ahead. Pickup/delivery details to confirm with owner.</p>
+</div>
+<div class="visual laia-visual tilt" aria-label="Stylised celebration cake illustration">
+<div class="cake"><div class="cake-shape"><div class="tier t1"></div><div class="tier t2"></div><div class="tier t3"></div></div></div>
+<div class="float" style="left:18px;top:18px">Cakes from $65<small>Final price by design/size</small></div>
+<div class="float" style="right:18px;bottom:18px">Order 5 days ahead<small>Made to order</small></div>
+</div>
+</div>
+</section>
+<section class="section" id="laia-menu">
+<div class="section-head"><p class="tag">Menu / Menú</p><h3>Clear prices, easy pre-order</h3><p class="muted">Starting prices below were found in the bakery's public posts. Final flavours, sizes and design prices to confirm with owner.</p></div>
+<div class="menu-grid">
+<div class="card"><p class="tag">Cakes / Bizcochos</p><h3>Celebration Cakes</h3><p class="price">From $65</p><ul class="list"><li><span>Size &amp; servings</span><b>Confirm</b></li><li><span>Flavour &amp; filling</span><b>Confirm</b></li><li><span>Design details</span><b>Send photo</b></li></ul></div>
+<div class="card"><p class="tag">Picaderas</p><h3>Party Trays</h3><p class="price">$70-$150</p><ul class="list"><li><span>Tray size</span><b>Confirm</b></li><li><span>Items included</span><b>Confirm</b></li><li><span>Event date</span><b>5 days ahead</b></li></ul></div>
+<div class="card"><p class="tag">Custom order</p><h3>Something Special?</h3><p class="muted">Send the date, servings and inspiration photo by text. The owner confirms availability and final price.</p><a class="btn accent" href="sms:+14047234964?&amp;body=Hi%2C%20I%27d%20like%20a%20custom%20order%20quote.%20Date%3A%20%20Servings%3A%20%20Idea%3A">Text your idea</a></div>
+</div>
+</section>
+<section class="section alt">
+<div class="section-head"><p class="tag">Gallery style</p><h3>Celebrations, front and centre</h3><p class="muted">Real cake and picadera photos would replace these colour panels.</p></div>
+<div class="gal"><div class="l1"><span>Birthday cakes</span></div><div class="l2"><span>Picaderas</span></div><div class="l3"><span>Made to order</span></div></div>
+</section>
+<section class="section">
+<div class="split">
+<div><p class="tag">Pre-order / Pre-orden</p><h3>Start your order in one text</h3><p class="muted">Acworth, GA. Made to order, please allow 5 days. Pickup or delivery details to confirm with owner.</p></div>
+<form id="laia-form">
+<label>Your name<input name="name" autocomplete="name" placeholder="Name"></label>
+<label>Event date<input name="date" placeholder="e.g. Saturday, Jan 10"></label>
+<label>Item<select name="item"><option>Celebration cake</option><option>Picadera tray</option><option>Cake + picadera</option><option>Custom order</option></select></label>
+<label>Servings / details<textarea name="details" placeholder="Servings, flavour, colours, theme..."></textarea></label>
+<button class="btn accent" type="submit">Text this pre-order</button>
+<p class="note">Concept demo only. The text goes to 404-723-4964 if you tap send in your messaging app.</p>
+</form>
+</div>
+</section>
+<div class="cta"><div><b>Like this direction for Laia's Dominican Bakery?</b><p>Paul can build the real version with the owner's full menu, photos, flavours and order rules.</p></div><a class="btn" href="https://wa.link/3owav0">WhatsApp Paul</a></div>
+</article>
+
+<footer>
+<p><b>Concept demos by Paul Oladipo.</b> These are design concepts only, not official websites for El Diner, Detailing With Derek, or Laia's Dominican Bakery. Prices, hours, addresses and availability must be confirmed with each owner before any real launch.</p>
+<p><a href="https://wa.link/3owav0">WhatsApp Paul</a> · <a href="https://oladipo-bukayomi.vercel.app">Paul's portfolio</a></p>
+</footer>
+</main>
+<script>
+(function(){
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08}):null;
+document.querySelectorAll('.reveal').forEach(function(el){if(io&&!reduce)io.observe(el);else el.classList.add('in')});
+if(!reduce&&window.matchMedia('(pointer:fine)').matches){
+document.querySelectorAll('.tilt').forEach(function(el){
+el.addEventListener('pointermove',function(ev){var r=el.getBoundingClientRect();var x=(ev.clientX-r.left)/r.width-.5;var y=(ev.clientY-r.top)/r.height-.5;el.style.transform='perspective(900px) rotateX('+(-y*7)+'deg) rotateY('+(x*9)+'deg) translateY(-2px)'});
+el.addEventListener('pointerleave',function(){el.style.transform=''});
+});
+var orbs=document.querySelectorAll('[data-parallax]');
+window.addEventListener('scroll',function(){var y=window.scrollY;orbs.forEach(function(o,i){o.style.transform='translateY('+((y%(900))/90*(i+1))+'px)'})},{passive:true});
+}
+function smsForm(id,number,intro){
+var f=document.getElementById(id);if(!f)return;
+f.addEventListener('submit',function(ev){ev.preventDefault();var d=new FormData(f);var lines=[intro];d.forEach(function(v,k){if(String(v).trim())lines.push(k+': '+v)});window.location.href='sms:'+number+'?&body='+encodeURIComponent(lines.join('\n'))});
+}
+smsForm('derek-form','+17868700123',"Hi Derek, I'd like to book a detail.");
+smsForm('laia-form','+14047234964',"Hi Laia's Dominican Bakery, I'd like to place an order.");
+})();
+</script>
+</body>
+</html>
